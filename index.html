@@ -1,0 +1,234 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+        Spotify Clone
+    </title>
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <script src="https://registry.npmmirror.com/vue/3.3.11/files/dist/vue.global.js"></script>
+
+</head>
+
+<body class="bg-gray-900 text-white font-roboto">
+    <!-- Navbar -->
+    <nav class="bg-gray-800 p-4 flex justify-between items-center">
+        <div class="flex items-center space-x-4">
+            <img alt="Spotify logo, a green circle with three curved lines inside representing sound waves"
+                class="w-10 h-10" src="logo.png" />
+            <h1 class="text-2xl font-bold">
+                Spotify
+            </h1>
+        </div>
+        <ul class="flex space-x-6">
+            <li>
+                <a class="hover:text-green-500" href="#">
+                    Home
+                </a>
+            </li>
+            <li>
+                <a class="hover:text-green-500" href="#">
+                    Search
+                </a>
+            </li>
+            <li>
+                <a class="hover:text-green-500" href="#">
+                    Your Library
+                </a>
+            </li>
+        </ul>
+        <div class="flex items-center space-x-4">
+            <button class="bg-green-500 px-4 py-2 rounded-full">
+                Sign Up
+            </button>
+            <button class="bg-white text-black px-4 py-2 rounded-full">
+                Log In
+            </button>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <div class="p-6">
+        <!-- Hero Section -->
+        <section class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">
+                Feel the Music
+            </h2>
+            <p class="text-lg mb-6">
+                Stream millions of songs for free.
+            </p>
+            <button class="bg-green-500 px-6 py-3 rounded-full text-lg">
+                Get Started
+            </button>
+        </section>
+        <!-- Featured Playlists -->
+        <section class="mb-12">
+            <h3 class="text-2xl font-bold mb-4">
+                Featured Playlists
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with abstract art in vibrant colors"
+                        class="w-full h-48 object-cover rounded-lg mb-4" src="./top hit.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Top Hits
+                    </h4>
+                    <p class="text-gray-400">
+                        The hottest tracks right now.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a serene landscape of mountains and a lake"
+                        class="w-full h-48 object-cover rounded-lg mb-4" src="./chill vibes.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Chill Vibes
+                    </h4>
+                    <p class="text-gray-400">
+                        Relax and unwind with these tunes.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a retro 80s style neon grid and sunset"
+                        class="w-full h-48 object-cover rounded-lg mb-4" src="./retro wave.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Retro Wave
+                    </h4>
+                    <p class="text-gray-400">
+                        Throwback to the 80s and 90s.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a close-up of a guitar" class="w-full h-48 object-cover rounded-lg mb-4"
+                        src="./classic rock.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Rock Classics
+                    </h4>
+                    <p class="text-gray-400">
+                        Timeless rock anthems.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- New Releases -->
+        <section class="mb-12">
+            <h3 class="text-2xl font-bold mb-4">
+                New Releases
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a futuristic cityscape" class="w-full h-48 object-cover rounded-lg mb-4"
+                        src="./future.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Future Sounds
+                    </h4>
+                    <p class="text-gray-400">
+                        The latest in electronic music.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a vibrant abstract painting"
+                        class="w-full h-48 object-cover rounded-lg mb-4" src="./art pop.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Art Pop
+                    </h4>
+                    <p class="text-gray-400">
+                        Innovative and artistic pop music.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a dark, moody forest" class="w-full h-48 object-cover rounded-lg mb-4"
+                        src="./dark beat.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Dark Beats
+                    </h4>
+                    <p class="text-gray-400">
+                        Moody and atmospheric tracks.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-4 rounded-lg">
+                    <img alt="Album cover with a colorful graffiti wall"
+                        class="w-full h-48 object-cover rounded-lg mb-4" src="./street.jpg" />
+                    <h4 class="text-xl font-bold">
+                        Street Vibes
+                    </h4>
+                    <p class="text-gray-400">
+                        Urban and hip-hop hits.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-800 p-6">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <img alt="Spotify logo, a green circle with three curved lines inside representing sound waves"
+                    class="w-10 h-10" src="./logo.png" />
+                <h1 class="text-2xl font-bold">
+                    Spotify
+                </h1>
+            </div>
+            <ul class="flex space-x-6">
+                <li>
+                    <a class="hover:text-green-500" href="#">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-green-500" href="#">
+                        Jobs
+                    </a>
+                </li>
+                <li>
+                    <a class="hover:text-green-500" href="#">
+                        For the Record
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="mt-6 text-center text-gray-400">
+            <p>
+                © 2025 Spotify Clone. All rights reserved.
+            </p>
+        </div>
+    </footer>
+    <script>
+        const { createApp, ref } = Vue;
+        createApp({
+            setup() {
+                const currentView = ref('hero');
+                const featuredPlaylists = ref([
+                    { title: 'Top Hits', description: 'The hottest tracks right now.', image: './top hit.jpg', alt: 'Album cover with abstract art in vibrant colors' },
+                    { title: 'Chill Vibes', description: 'Relax and unwind with these tunes.', image: './chill vibes.jpg', alt: 'Album cover with a serene landscape of mountains and a lake' },
+                    { title: 'Retro Wave', description: 'Throwback to the 80s and 90s.', image: './retro wave.jpg', alt: 'Album cover with a retro 80s style neon grid and sunset' },
+                    { title: 'Rock Classics', description: 'Timeless rock anthems.', image: './classic rock.jpg', alt: 'Album cover with a close-up of a guitar' },
+                ]);
+                const newReleases = ref([
+                    { title: 'Future Sounds', description: 'The latest in electronic music.', image: './future.jpg', alt: 'Album cover with a futuristic cityscape' },
+                    { title: 'Art Pop', description: 'Innovative and artistic pop music.', image: './art pop.jpg', alt: 'Album cover with a vibrant abstract painting' },
+                    { title: 'Dark Beats', description: 'Moody and atmospheric tracks.', image: './dark beat.jpg', alt: 'Album cover with a dark, moody forest' },
+                    { title: 'Street Vibes', description: 'Urban and hip-hop hits.', image: './street.jpg', alt: 'Album cover with a colorful graffiti wall' },
+                ]);
+                function navigate(view) {
+                    currentView.value = view;
+                }
+                function signUp() {
+                    alert('Sign Up button clicked');
+                }
+                function logIn() {
+                    alert('Log In button clicked');
+                }
+                function getStarted() {
+                    alert('Get Started button clicked');
+                }
+                return { currentView, featuredPlaylists, newReleases, navigate, signUp, logIn, getStarted };
+            }
+        }).mount('#app');
+    </script>
+
+</body>
+
+</html>
